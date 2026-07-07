@@ -1,0 +1,17 @@
+node_modules/
+dist/
+tmp_pdf_pages/
+.edge-check-desktop/
+.edge-check-mobile/
+
+public/images/
+public/logo/
+public/*.mp4
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+debug-*.png
+.DS_Store
